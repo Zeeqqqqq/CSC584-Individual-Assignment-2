@@ -43,16 +43,16 @@ The system follows the Model-View-Controller (MVC) concept by using JavaBean for
 
 ### Project Structure
 
-* `web/index.html` — Student profile input form.
-* `web/profile.jsp` — Displays the submitted profile information.
-* `web/viewProfiles.jsp` — Displays all student profiles retrieved by the Servlet.
-* `web/searchProfile.jsp` — Displays the search form and matching profiles.
-* `src/java/com/csc584/profile/ProfileBean.java` — JavaBean containing student profile attributes, getters, and setters.
-* `src/java/com/csc584/profile/ProfileServlet.java` — Processes form submissions and saves profile information using JDBC.
-* `src/java/com/csc584/profile/ViewProfilesServlet.java` — Retrieves all student profiles from the database.
-* `src/java/com/csc584/profile/SearchProfileServlet.java` — Searches student profiles by Student ID or Name.
-* `database.sql` — SQL script for creating the PROFILE table.
-* `screenshots/` — Screenshots of the application.
+* `web/index.html` - Student profile input form.
+* `web/profile.jsp` - Displays the submitted profile information.
+* `web/viewProfiles.jsp` - Displays all student profiles retrieved by the Servlet.
+* `web/searchProfile.jsp` - Displays the search form and matching profiles.
+* `src/java/com/csc584/profile/ProfileBean.java` - JavaBean containing student profile attributes, getters, and setters.
+* `src/java/com/csc584/profile/ProfileServlet.java` - Processes form submissions and saves profile information using JDBC.
+* `src/java/com/csc584/profile/ViewProfilesServlet.java` - Retrieves all student profiles from the database.
+* `src/java/com/csc584/profile/SearchProfileServlet.java` - Searches student profiles by Student ID or Name.
+* `database.sql` - SQL script for creating the PROFILE table.
+* `screenshots/` - Screenshots of the application.
 
 ### Database Structure
 
