@@ -88,3 +88,16 @@ The SQL script is provided in `database.sql`.
 13. Open `/ViewProfilesServlet` to view all saved profiles.
 14. Open `/SearchProfileServlet` to search profiles using Student ID or Name.
 
+### Screenshots
+
+#### Profile Form
+![Profile Form](screenshots/ProfileForm.png)
+
+#### Profile Details
+![Profile Details](screenshots/ProfileDetails.png)
+
+#### View Profiles
+![View Profiles](screenshots/ViewProfiles.png)
+
+#### Search Profile
+![Search Profile](screenshots/SearchProfile.png)
